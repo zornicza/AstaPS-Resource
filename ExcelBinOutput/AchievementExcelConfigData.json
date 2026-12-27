@@ -41470,6 +41470,25 @@
   },
   {
     "progress": 1,
+    "finishRewardId": 801757,
+    "titleTextMapHash": 1418402028,
+    "ps5TitleTextMapHash": 4183804951,
+    "id": 81757,
+    "orderId": 1757,
+    "isDeleteWatcherAfterFinish": true,
+    "descTextMapHash": 1343854725,
+    "triggerConfig": {
+      "paramList": [
+        "77694",
+        "",
+        "",
+        ""
+      ],
+      "triggerType": "TRIGGER_FINISH_PARENT_QUEST_AND"
+    }
+  },
+  {
+    "progress": 1,
     "finishRewardId": 802313,
     "titleTextMapHash": 1392019540,
     "ps5TitleTextMapHash": 4111424967,
